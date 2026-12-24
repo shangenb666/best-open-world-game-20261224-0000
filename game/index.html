@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="FOLDCOAST: an open world on a paper coast. Fold a seam and the far shore comes to your feet — but the last fold unfolds behind you. 12 regions, 24 landmarks, 16 fold seams, 64 cranes, 12 deliveries.">
+<title>FOLDCOAST — fold the coast, deliver the post</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #21303e; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: crosshair; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="FOLDCOAST: an open world on a paper coast. Walk or ride the post trike, fold seams to bring the far shore to your feet, and deliver twelve parcels across twelve regions."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script src="./src/world.js"></script>
+<script src="./src/audio.js"></script>
+<script src="./src/render.js"></script>
+<script src="./src/main.js"></script>
+</body>
+</html>
